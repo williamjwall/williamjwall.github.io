@@ -2,6 +2,25 @@
   "professionalProjects": [],
   "personalProjects": [
     {
+      "title": "Verimodel",
+      "date": "2026",
+      "links": [
+        {
+          "text": "View Here",
+          "url": "https://www.verimodel.org"
+        },
+        {
+          "text": "Evals",
+          "url": "https://github.com/williamjwall/verimodel-evals"
+        },
+        {
+          "text": "MCP Server",
+          "url": "https://github.com/williamjwall/verimodel-mcp"
+        }
+      ],
+      "description": "A curated directory of official sources on AI safety and governance: laws and regulations, government AI bodies, standards, independent evaluations and incident records, each linked to the original. Includes an open-source Inspect evaluation that tests whether models' stated reasons actually drive their credit, rental and hiring decisions, plus an 8-test suite checking behaviors laws ask for, such as AI disclosure, crisis referrals and prompt-injection resistance. An MCP server lets AI assistants search the directory and quote AI laws with links to the official texts."
+    },
+    {
       "title": "Renewable Site Risk Atlas",
       "date": "2026",
       "links": [
