@@ -32,6 +32,18 @@
       "description": "An interactive atlas of weather-hazard exposure for 20,000+ wind and solar sites worldwide, covering hail, wind, tornadoes, tropical cyclones, extreme rain and heat. Explore sites on a globe colored by risk, compare site score cards, and query the underlying data."
     },
     {
+      "title": "ClipSage",
+      "date": "2025",
+      "links": [
+        {
+          "text": "GitHub",
+          "url": "https://github.com/williamjwall/clipsage"
+        }
+      ],
+      "description": "An offline clipboard history desktop app with keyword and semantic search. Everything you copy is stored locally in SQLite, and when Ollama is running, clips are embedded so you can search by meaning, not just exact words. Keyword search works without Ollama, and clips are embedded in the background once it becomes reachable.",
+      "technologies": ["Rust", "Tauri", "TypeScript", "SQLite", "Ollama"]
+    },
+    {
       "title": "Tree-LSTM Compositional Semantics",
       "date": "2025",
       "links": [
@@ -69,6 +81,22 @@
         "ML Model Training",
         "MLOps"
       ]
+    },
+    {
+      "title": "Investigating Gradient Boosting Machines",
+      "date": "2022",
+      "links": [
+        {
+          "text": "GitHub",
+          "url": "https://github.com/williamjwall/ensemble_investigation"
+        },
+        {
+          "text": "Colab",
+          "url": "https://colab.research.google.com/github/williamjwall/ensemble_investigation/blob/main/concrete_strength_final.ipynb"
+        }
+      ],
+      "description": "After TPOT's automated pipeline search picked a gradient boosting machine for the UC Irvine concrete compressive strength dataset, I dug into how the algorithm works instead of treating it as a black box. The notebook builds and tunes a baseline, analyzes how each parameter affects gradient boosting as a regressor, then reframes the problem as classification and walks through the math behind the loss function.",
+      "technologies": ["Python", "scikit-learn", "TPOT", "Jupyter"]
     }
   ]
 }
