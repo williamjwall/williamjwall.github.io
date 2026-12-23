@@ -18,7 +18,7 @@
           "url": "https://github.com/williamjwall/verimodel-mcp"
         }
       ],
-      "description": "A curated directory of official sources on AI safety and governance: laws and regulations, government AI bodies, standards, independent evaluations and incident records, each linked to the original. Includes an open-source Inspect evaluation that tests whether models' stated reasons actually drive their credit, rental and hiring decisions, plus an 8-test suite checking behaviors laws ask for, such as AI disclosure, crisis referrals and prompt-injection resistance. An MCP server lets AI assistants search the directory and quote AI laws with links to the official texts."
+      "description": "A self-study project in AI safety and governance: a curated directory of official sources, from laws and standards to government bodies and independent evaluations, each linked to the original. It also includes open-source model evaluations and an MCP server that lets AI assistants search the directory."
     },
     {
       "title": "Renewable Site Risk Atlas",
@@ -64,7 +64,7 @@
           "url": "https://williamjwall.github.io/webGL-art-backgrounds/"
         }
       ],
-      "description": "random webGL canvas I make as a hobby"
+      "description": "Generative WebGL canvases I make as a hobby."
     },
     {
       "title": "Data Engineer",

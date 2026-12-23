@@ -1679,3 +1679,8 @@ body.dark-theme .mobile-title h1 {
         box-shadow: none;
     }
 }
+
+/* Space between stacked bio paragraphs on mobile */
+.mobile-bio p + p {
+    margin-top: 8px;
+}
